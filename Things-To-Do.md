@@ -1,6 +1,8 @@
 - Opcode instruction implementation
 - Memory address mapping
 - Finish the ADT for representing instructions
+- Load ROM into memory
+  - load bytestring to uarray, either with bytestring library function or loop
 - Shifted register handling
 - Instruction parsing
   - bit masks
