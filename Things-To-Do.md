@@ -1,0 +1,3 @@
+- Opcode instruction implementation
+- Memory address mapping
+- Instruction parsing
