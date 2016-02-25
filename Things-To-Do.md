@@ -1,5 +1,6 @@
 - Opcode instruction implementation
 - Memory address mapping
+- Finish the ADT for representing instructions
 - Instruction parsing
   - bit masks
   - bit parsing
