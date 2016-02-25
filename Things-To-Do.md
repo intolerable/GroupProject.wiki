@@ -7,3 +7,6 @@
 - Instruction parsing
   - bit masks
   - bit parsing
+
+## to research
+- to update the pc reg we need to add a specific offset which is different for arm and thumb, need to find these out
