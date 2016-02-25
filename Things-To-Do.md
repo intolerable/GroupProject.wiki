@@ -1,3 +1,5 @@
 - Opcode instruction implementation
 - Memory address mapping
 - Instruction parsing
+  - bit masks
+  - bit parsing
